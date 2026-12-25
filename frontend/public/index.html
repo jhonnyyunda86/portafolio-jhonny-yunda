@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth dark">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/jpeg" href="%PUBLIC_URL%/images/logo-jy.jpg" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/images/logo-jy.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#020617" />
+    <meta
+      name="description"
+      content="Portafolio de Jhonny Yunda — Tecnólogo en Análisis y Desarrollo de Software y Desarrollador Full Stack en Neiva, Huila, Colombia. Python, PHP, SQL, NoSQL y React."
+    />
+    <meta name="author" content="Jhonny Yunda" />
+
+    <!-- Open Graph / WhatsApp / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jhonny Yunda | Desarrollador Full Stack" />
+    <meta
+      property="og:description"
+      content="Tecnólogo en Análisis y Desarrollo de Software con 2+ años de experiencia en Python, PHP, SQL, NoSQL y React. Conoce mis proyectos en producción."
+    />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:image" content="%PUBLIC_URL%/images/logo-jy.jpg" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jhonny Yunda | Desarrollador Full Stack" />
+    <meta
+      name="twitter:description"
+      content="Portafolio profesional de Jhonny Yunda — Proyectos Full Stack, stack técnico y contacto."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Jhonny Yunda | Desarrollador Full Stack</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("portfolio-theme");
+          if (saved === "light") {
+            document.documentElement.classList.remove("dark");
+          } else {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased transition-colors duration-300 selection:bg-cyan-400/30 selection:text-cyan-900 dark:bg-slate-950 dark:text-slate-100 dark:selection:text-cyan-200">
+    <noscript>Necesitas habilitar JavaScript para ver este portafolio.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
